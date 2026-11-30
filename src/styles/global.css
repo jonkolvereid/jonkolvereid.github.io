@@ -13,7 +13,7 @@
   --color-text: #1b1b1b; /* main text */
   --color-muted: #8C0E03; /* secondary text */
   --color-line: #0E1126; /* thin dividers */
-  --color-accent: #b53a0a; /* links and highlights */
+  --color-accent: #333740; /* links and highlights */
 
   /* Type — these are fonts every computer already has.
      To use a Google Font instead, ask Claude to add it. */
