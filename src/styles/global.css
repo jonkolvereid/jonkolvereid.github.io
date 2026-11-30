@@ -9,7 +9,7 @@
 /* ── 1. DESIGN TOKENS ───────────────────────────────────── */
 :root {
   /* Color */
-  --color-bg: #f7f5f0; /* page background */
+  --color-bg: #ABABAB; /* page background */
   --color-text: #1b1b1b; /* main text */
   --color-muted: #5c5c5c; /* secondary text */
   --color-line: #dcd8cd; /* thin dividers */
