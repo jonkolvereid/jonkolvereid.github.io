@@ -6,10 +6,10 @@
 
 export const site = {
   // Shown in the header, footer, and browser tab
-  name: "Your Name",
+  name: "Jon Kolvereid",
 
   // The big line on the home page. One sentence about what you make.
-  tagline: "An artist making things worth looking at.",
+  tagline: "Jon Kolvereid is an aspiring music producer from Colorado with a growing interest in sound visualization software.",
 
   // A short paragraph under the tagline
   intro:
