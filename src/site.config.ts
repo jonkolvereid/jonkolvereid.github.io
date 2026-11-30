@@ -9,17 +9,17 @@ export const site = {
   name: "Jon Kolvereid",
 
   // The big line on the home page. One sentence about what you make.
-  tagline: "Jon Kolvereid is an aspiring music producer from Colorado with a growing interest in sound visualization software.",
+  tagline: "Creating work that stimulates the ears, moves the feet, and engages the eyes and mind. ",
 
   // A short paragraph under the tagline
   intro:
-    "Replace this with two or three sentences about your practice: what you make, what you care about, and what you're working on now.",
+    "Jon Kolvereid is an aspiring music producer from Colorado with a growing interest in sound visualization software.",
 
   // Used by search engines and when your link is shared (keep it under ~160 characters)
-  description: "Portfolio of Your Name — selected work in ...",
+  description: "Portfolio of Jon Kolvereid",
 
   // Shown in the footer. Delete the line if you'd rather not show an email.
-  email: "you@example.com",
+  email: "jonkolvereid@gmail.com",
 
   // Top navigation. Add a page to src/pages/, then add a line here to link to it.
   nav: [
