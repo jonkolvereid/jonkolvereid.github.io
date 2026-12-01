@@ -17,8 +17,8 @@
 
   /* Type — these are fonts every computer already has.
      To use a Google Font instead, ask Claude to add it. */
-  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --font-display: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --font-body: Garamond, Georgia, serif;
+  --font-display: "Franklin Gothic Medium", "Arial Narrow", sans-serif;
   --text-base: 1.0625rem;
   --line-height: 1.65;
 
