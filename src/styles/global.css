@@ -10,7 +10,7 @@
 :root {
   /* Color */
   --color-bg: #ABABAB; /* page background */
-  --color-text: #1b1b1b; /* main text */
+  --color-text: #0D0D0D; /* main text */
   --color-muted: #8C0E03; /* secondary text */
   --color-line: #0E1126; /* thin dividers */
   --color-accent: #333740; /* links and highlights */
