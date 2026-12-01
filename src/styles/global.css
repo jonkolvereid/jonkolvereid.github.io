@@ -17,8 +17,8 @@
 
   /* Type — these are fonts every computer already has.
      To use a Google Font instead, ask Claude to add it. */
-  --font-body: Garamond, Georgia, serif;
-  --font-display: "Franklin Gothic Medium", "Arial Narrow", sans-serif;
+  --font-body: "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Helvetica Neue", Arial, sans-serif;
   --text-base: 1.0625rem;
   --line-height: 1.65;
 
