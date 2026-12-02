@@ -4,9 +4,9 @@
 # or YouTube (https://www.youtube.com/embed/CODE), not the normal watch link.
 # The video replaces the cover at the top of the page; the cover is still
 # used for the card on the home page.
-title: Field Notes
-description: A short film about walking the same route every morning for a year.
-category: Short film
+title: Shine on Norlin Library Projection  
+description: Shine on Norlin is a signature event celebrating CU Boulder’s 150th anniversary and the debut of a large-scale light show projection on the west face of Norlin Library.
+category: Concert/Show/Festival
 date: 2024-11-02
 role: Director, editor
 
