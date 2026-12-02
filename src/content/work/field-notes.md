@@ -7,7 +7,7 @@
 title: Shine on Norlin Library Projection  
 description: Shine on Norlin is a signature event celebrating CU Boulder’s 150th anniversary and the debut of a large-scale light show projection on the west face of Norlin Library.
 category: Concert/Show/Festival
-date: 2024-11-02
+date: 2026-10-01 to 2026-11-01
 role: Director, editor
 
 cover: ../../assets/work/field-notes-cover.jpg
