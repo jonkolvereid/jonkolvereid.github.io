@@ -8,28 +8,31 @@ title: Shine on Norlin Library Projection
 description: Shine on Norlin is a signature event celebrating CU Boulder’s 150th anniversary and the debut of a large-scale light show projection on the west face of Norlin Library.
 category: Concert/Show/Festival
 date: 2026-10-01 to 2026-11-01
-role: Director, editor
+role: Projection Mapping & Visual Design.
 
-cover: ../../assets/work/field-notes-cover.jpg
-coverAlt: Rolling green and tan hills layered in front of a pale sun.
+cover: ../../assets/work/Norlin_Screenshot_1.png
+coverAlt: This image displays what my projection looked like at Norlin Library.
 
 video: https://www.youtube.com/embed/aqz-KE-bpKQ   # placeholder: Big Buck Bunny © Blender Foundation (CC BY 3.0)
 
 gallery:
-  - image: ../../assets/work/field-notes-still-01.jpg
-    alt: Layered green hills under a pale cream sun.
-    caption: Still from the opening sequence.
-  - image: ../../assets/work/field-notes-still-02.jpg
-    alt: Overlapping circles in muted greens and browns on a sand-colored ground.
-    caption: A frame from the title card.
+ - image: ../../assets/work/Iphone_Norlin.png
+    alt: This image shows me taking a video of my projection project.
+    caption: Through the lens of an iPhone.
+  - image: ../../assets/work/Norlin_Test_3DPrint.png
+    alt: This image shows my projection project on a small 3D-printed model so I could get a better idea of what the final project would look like at Norlin Library.
+    caption: 3D Model Test Run.
 
 links:
   - label: Festival page
     url: https://example.com
 ---
 
-Replace this with your own text. For a film, useful things to include: the length, where it screened, the format you shot on, and who worked on it.
+Shine on Norlin Library Projection is a projection mapping and visual design project I created in 2026 in celebration of CU Boulder's 150th anniversary.
 
-**Running time:** 12 minutes. **Shot on:** whatever you actually used.
+The visual is abstract and color-changing, built in TouchDesigner.
+
+I displayed the finished projection at Norlin Library.
+**Running time:** 2 minutes. 
 
 The video above is a stand-in so you can see how embedded video looks — it's the Blender Foundation's open-licensed short film *Big Buck Bunny*. Swap it for your own.
