@@ -4,19 +4,17 @@
 # or YouTube (https://www.youtube.com/embed/CODE), not the normal watch link.
 # The video replaces the cover at the top of the page; the cover is still
 # used for the card on the home page.
-title: Shine on Norlin Library Projection  
-description: Shine on Norlin is a signature event celebrating CU Boulder’s 150th anniversary and the debut of a large-scale light show projection on the west face of Norlin Library.
+title: Shine on Norlin Library Projection
+description: Shine on Norlin is a signature event celebrating CU Boulder's 150th anniversary and the debut of a large-scale light show projection on the west face of Norlin Library.
 category: Concert/Show/Festival
-date: 2026-10-01 to 2026-11-01
-role: Projection Mapping & Visual Design.
+date: 2026-10-01
+role: Projection Mapping & Visual Design
 
 cover: ../../assets/work/Norlin_Screenshot_1.png
 coverAlt: This image displays what my projection looked like at Norlin Library.
 
-video: https://www.youtube.com/embed/aqz-KE-bpKQ   # placeholder: Big Buck Bunny © Blender Foundation (CC BY 3.0)
-
 gallery:
- - image: ../../assets/work/Iphone_Norlin.png
+  - image: ../../assets/work/Iphone_Norlin.png
     alt: This image shows me taking a video of my projection project.
     caption: Through the lens of an iPhone.
   - image: ../../assets/work/Norlin_Test_3DPrint.png
