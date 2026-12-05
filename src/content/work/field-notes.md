@@ -36,6 +36,7 @@ I displayed the finished projection at Norlin Library.
 **Running time:** 2 minutes. 
 
 Video Attribution
+
 Student Showcase - Shine on Norlin_Lamar Clark_Fall 2026
 Produced by: Lamar Clark, Videographer, CMDI, University of Colorado Boulder
 Student Role: Projection Mapping & Visual Design
