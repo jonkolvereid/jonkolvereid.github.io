@@ -25,7 +25,7 @@ gallery:
 
 links:
   - label: Festival page
-    url: https://example.com
+    url: [https://example.com](https://www.colorado.edu/150/university-colorado-boulder-sesquicentennial-shine-norlin)
 ---
 
 Shine on Norlin Library Projection is a projection mapping and visual design project I created in 2026 in celebration of CU Boulder's 150th anniversary.
