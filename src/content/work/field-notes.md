@@ -35,4 +35,8 @@ The visual is abstract and color-changing, built in TouchDesigner.
 I displayed the finished projection at Norlin Library.
 **Running time:** 2 minutes. 
 
-The video above is a stand-in so you can see how embedded video looks — it's the Blender Foundation's open-licensed short film *Big Buck Bunny*. Swap it for your own.
+Video Attribution
+Student Showcase - Shine on Norlin_Lamar Clark_Fall 2026
+Produced by: Lamar Clark, Videographer, CMDI, University of Colorado Boulder
+Student Role: Projection Mapping & Visual Design
+Copyright: © 2026  University of Colorado Boulder, College of Communication, Media, Design and Information. Used with permission for educational/portfolio display.
