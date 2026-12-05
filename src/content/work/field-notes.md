@@ -13,6 +13,8 @@ role: Projection Mapping & Visual Design
 cover: ../../assets/work/Norlin_Screenshot_1.png
 coverAlt: This image displays what my projection looked like at Norlin Library.
 
+video: https://www.youtube.com/embed/BzAYHGCyXUM
+
 gallery:
   - image: ../../assets/work/Iphone_Norlin.png
     alt: This image shows me taking a video of my projection project.
