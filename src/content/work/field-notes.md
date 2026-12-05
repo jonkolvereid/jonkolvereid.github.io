@@ -35,7 +35,7 @@ The visual is abstract and color-changing, built in TouchDesigner.
 I displayed the finished projection at Norlin Library.
 **Running time:** 2 minutes. 
 
-Video Attribution
+Video Attribution:
 
 Student Showcase - Shine on Norlin_Lamar Clark_Fall 2026
 Produced by: Lamar Clark, Videographer, CMDI, University of Colorado Boulder
